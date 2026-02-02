@@ -1,0 +1,17 @@
+[
+    {
+        "city": "London",
+        "title": "The Ritz",
+        "kind": "hotel"
+    },
+    {
+        "city": "London",
+        "title": "The Savoy",
+        "kind": "hotel"
+    },
+    {
+        "city": "Paris",
+        "title": "Hôtel de Crillon",
+        "kind": "hotel"
+    }
+]

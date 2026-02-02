@@ -1,0 +1,17 @@
+[
+  {
+    "city": "London",
+    "title": "Tesla Model S",
+    "kind": "car"
+  },
+  {
+    "city": "London",
+    "title": "BMW 3 Series",
+    "kind": "car"
+  },
+  {
+    "city": "Paris",
+    "title": "Peugeot 208",
+    "kind": "car"
+  }
+]
